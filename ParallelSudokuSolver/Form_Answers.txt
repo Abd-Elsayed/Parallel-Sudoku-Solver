@@ -1,0 +1,14 @@
+ANSWERS FOR THE SUBMISSION FORM (copy and paste)
+
+Project idea: Project 5 - Parallel Sudoku Solver (Backtracking + Task Splitting)
+
+GUI framework: Java Swing (javax.swing)
+IDE: Apache NetBeans (Maven project, Java 17 or newer)
+
+Bonus features:
+1. GUI (Java Swing) - SudokuGUI: load a puzzle from a text file, show it on the board, solve it on a button click with the sequential or the parallel solver (time is shown), generate a new puzzle (Easy / Medium / Hard), save the board.
+2. Puzzle generator with unique-solution check - PuzzleGenerator (integrated in the GUI "Generate" button and in the batch experiment).
+3. Batch solving with aggregate statistics - SudokuBatchExperiment: average sequential / parallel time, average / best / worst speedup for each difficulty level, batch of generated puzzles, results saved to results.csv.
+
+How to run: see README.md (NetBeans: right-click SudokuGUI / SudokuBatchExperiment / SudokuTests -> Run File).
+Report: Project_Report.pdf

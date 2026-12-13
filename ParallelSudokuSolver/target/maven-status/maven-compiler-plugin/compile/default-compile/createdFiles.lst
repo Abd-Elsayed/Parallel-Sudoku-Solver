@@ -1,0 +1,14 @@
+sudoku\ParallelSudokuSolver$SolveTask.class
+sudoku\SudokuTests.class
+sudoku\SudokuBatchExperiment.class
+sudoku\SudokuSolver.class
+sudoku\PuzzleLibrary.class
+sudoku\SudokuGUI.class
+sudoku\SudokuExperiment.class
+sudoku\PuzzleGenerator.class
+sudoku\SudokuBoard.class
+sudoku\SudokuIO.class
+sudoku\SudokuGUI$1.class
+sudoku\SequentialSudokuSolver.class
+sudoku\SudokuGUI$2.class
+sudoku\ParallelSudokuSolver.class

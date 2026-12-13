@@ -1,0 +1,15 @@
+puzzle,level,sequential_ms,parallel_ms,speedup
+Easy 1,Easy,0.064,0.611,0.10
+Easy 2,Easy,0.227,1.068,0.21
+Medium 1,Medium,1.272,2.268,0.56
+Medium 2,Medium,23.232,2.546,9.12
+Hard 1,Hard,1600.116,355.795,4.50
+Hard 2,Hard,5001.957,1038.009,4.82
+
+maxDepth,parallel_ms,speedup_vs_sequential
+0,1635.649,0.97
+1,1022.604,1.56
+2,250.509,6.35
+3,253.416,6.28
+4,300.575,5.29
+5,350.754,4.54
